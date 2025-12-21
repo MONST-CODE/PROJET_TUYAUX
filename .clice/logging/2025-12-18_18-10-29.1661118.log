@@ -1,0 +1,370 @@
+[2025-12-18 19:10:29.124] [info] [thread 17596] [clice.cc:101] argv[0] = c:\Users\HP\AppData\Roaming\Code\User\globalStorage\ykiko.clice-vscode\bin\clice.exe
+[2025-12-18 19:10:29.125] [info] [thread 17596] [clice.cc:101] argv[1] = --mode=pipe
+[2025-12-18 19:10:29.146] [info] [thread 17596] [clice.cc:115] Server starts listening on stdin/stdout
+[2025-12-18 19:10:29.165] [info] [thread 17596] [Server.cpp:163] <-- Handling request: initialize(0)
+[2025-12-18 19:10:29.165] [info] [thread 17596] [Lifecycle.cpp:8] Initialize from client: Visual Studio Code, version: 1.106.3
+[2025-12-18 19:10:29.166] [warning] [thread 17596] [Lifecycle.cpp:27] Fail to load config, because: Config file doesn't exist!
+[2025-12-18 19:10:29.166] [info] [thread 17596] [Lifecycle.cpp:28] Use default config: {
+    "project": {
+        "cache_dir": "C:\\Users\\HP\\Desktop\\PROJET_TUYAUX\\.clice\\cache",
+        "clang_tidy": false,
+        "compile_commands_dirs": [
+            "C:\\Users\\HP\\Desktop\\PROJET_TUYAUX\\build"
+        ],
+        "index_dir": "C:\\Users\\HP\\Desktop\\PROJET_TUYAUX\\.clice\\index",
+        "logging_dir": "C:\\Users\\HP\\Desktop\\PROJET_TUYAUX\\.clice\\logging",
+        "max_active_file": 8,
+        "root": true
+    },
+    "rules": [],
+    "workspace": "C:\\Users\\HP\\Desktop\\PROJET_TUYAUX"
+}
+[2025-12-18 19:10:29.168] [warning] [thread 17596] [Command.cpp:627] Failed to read CDB file: C:\Users\HP\Desktop\PROJET_TUYAUX\build\compile_commands.json, no such file or directory
+[2025-12-18 19:10:29.168] [warning] [thread 17596] [Command.cpp:647] Can not found any valid CDB file from given directories, search recursively from workspace: C:\Users\HP\Desktop\PROJET_TUYAUX ...
+[2025-12-18 19:10:29.168] [warning] [thread 17596] [Document.cpp:15] Fail to load cache info, because: no such file or directory
+[2025-12-18 19:10:29.251] [info] [thread 17596] [Server.cpp:170] --> Handled request: initialize(0) 85ms
+[2025-12-18 19:10:29.352] [info] [thread 17596] [Server.cpp:173] <-- Handling notification: initialized
+[2025-12-18 19:10:29.352] [info] [thread 17596] [Indexer.cpp:112] Fail to load project index form C:\Users\HP\Desktop\PROJET_TUYAUX\.clice\index\project.idx
+[2025-12-18 19:10:29.352] [info] [thread 17596] [Server.cpp:180] --> Handled notification: initialized 0ms
+[2025-12-18 19:10:30.092] [info] [thread 17596] [Server.cpp:173] <-- Handling notification: textDocument/didOpen
+[2025-12-18 19:10:30.093] [info] [thread 17596] [Server.cpp:180] --> Handled notification: textDocument/didOpen 0ms
+[2025-12-18 19:10:30.907] [info] [thread 17596] [Document.cpp:202] Start building PCH for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\main.cpp, command: [ clang++ -std=c++20 -nostdlibinc --target=x86_64-w64-windows-gnu -isystem C:\msys64\ucrt64\include\c++\15.2.0 -isystem C:\msys64\ucrt64\include\c++\15.2.0\x86_64-w64-mingw32 -isystem C:\msys64\ucrt64\include\c++\15.2.0\backward -isystem C:\msys64\ucrt64\include -resource-dir=C:\Users\HP\AppData\Roaming\Code\User\globalStorage\ykiko.clice-vscode\lib\clang\21 C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\main.cpp]
+[2025-12-18 19:10:30.951] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentSymbol(1)
+[2025-12-18 19:10:31.010] [info] [thread 17596] [Document.cpp:230] Building PCH successfully for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\main.cpp
+[2025-12-18 19:10:31.046] [info] [thread 17596] [Document.cpp:352] Building AST successfully for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\main.cpp
+[2025-12-18 19:10:31.059] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentSymbol(1) 108ms
+[2025-12-18 19:10:31.232] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentLink(2)
+[2025-12-18 19:10:31.258] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentLink(2) 25ms
+[2025-12-18 19:10:31.698] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(3)
+[2025-12-18 19:10:31.744] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/inlayHint(3) 46ms
+[2025-12-18 19:10:31.787] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(4)
+[2025-12-18 19:10:31.800] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(5)
+[2025-12-18 19:10:31.800] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(4) 12ms
+[2025-12-18 19:10:31.822] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:10:31.823] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(5) 22ms
+[2025-12-18 19:10:31.980] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/setTrace
+[2025-12-18 19:10:32.019] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(6)
+[2025-12-18 19:10:32.022] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/semanticTokens/full(7)
+[2025-12-18 19:10:32.022] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/setTrace
+[2025-12-18 19:10:32.022] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(6) 3ms
+[2025-12-18 19:10:32.044] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/setTrace
+[2025-12-18 19:10:32.078] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/semanticTokens/full(7) 56ms
+[2025-12-18 19:10:33.677] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:10:33.742] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(8)
+[2025-12-18 19:10:33.743] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/inlayHint(8) 0ms
+[2025-12-18 19:10:33.745] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentSymbol(9)
+[2025-12-18 19:10:33.747] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:10:33.747] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentSymbol(9) 2ms
+[2025-12-18 19:10:36.855] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(10)
+[2025-12-18 19:10:36.861] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(10) 5ms
+[2025-12-18 19:10:36.905] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(11)
+[2025-12-18 19:10:36.909] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(11) 4ms
+[2025-12-18 19:10:37.051] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/semanticTokens/full(12)
+[2025-12-18 19:10:37.052] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/semanticTokens/full(12) 1ms
+[2025-12-18 19:10:37.286] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:10:37.348] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:10:37.381] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(13)
+[2025-12-18 19:10:37.421] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:10:37.421] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(13) 39ms
+[2025-12-18 19:10:39.188] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(14)
+[2025-12-18 19:10:39.189] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/inlayHint(14) 0ms
+[2025-12-18 19:11:07.264] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(15)
+[2025-12-18 19:11:07.264] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(16)
+[2025-12-18 19:11:07.265] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(15) 1ms
+[2025-12-18 19:11:07.266] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(16) 1ms
+[2025-12-18 19:11:07.270] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/semanticTokens/full(17)
+[2025-12-18 19:11:07.271] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:11:07.271] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/semanticTokens/full(17) 0ms
+[2025-12-18 19:11:07.344] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:11:07.410] [info] [thread 17596] [Server.cpp:173] <-- Handling notification: textDocument/didOpen
+[2025-12-18 19:11:07.410] [info] [thread 17596] [Server.cpp:180] --> Handled notification: textDocument/didOpen 0ms
+[2025-12-18 19:11:07.411] [info] [thread 17596] [Document.cpp:202] Start building PCH for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Game.h, command: [ clang++ -std=c++20 -nostdlibinc --target=x86_64-w64-windows-gnu -isystem C:\msys64\ucrt64\include\c++\15.2.0 -isystem C:\msys64\ucrt64\include\c++\15.2.0\x86_64-w64-mingw32 -isystem C:\msys64\ucrt64\include\c++\15.2.0\backward -isystem C:\msys64\ucrt64\include -resource-dir=C:\Users\HP\AppData\Roaming\Code\User\globalStorage\ykiko.clice-vscode\lib\clang\21 C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Game.h]
+[2025-12-18 19:11:07.426] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentSymbol(18)
+[2025-12-18 19:11:07.470] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/semanticTokens/full(19)
+[2025-12-18 19:11:07.481] [info] [thread 17596] [Document.cpp:230] Building PCH successfully for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Game.h
+[2025-12-18 19:11:07.514] [info] [thread 17596] [Document.cpp:352] Building AST successfully for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Game.h
+[2025-12-18 19:11:07.514] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentSymbol(18) 88ms
+[2025-12-18 19:11:07.514] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/semanticTokens/full(19) 44ms
+[2025-12-18 19:11:07.556] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(20)
+[2025-12-18 19:11:07.557] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/inlayHint(20) 1ms
+[2025-12-18 19:11:07.720] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentLink(21)
+[2025-12-18 19:11:07.743] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentLink(21) 22ms
+[2025-12-18 19:11:07.993] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(22)
+[2025-12-18 19:11:07.993] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(23)
+[2025-12-18 19:11:07.994] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(22) 1ms
+[2025-12-18 19:11:07.994] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(23) 0ms
+[2025-12-18 19:11:08.204] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:11:08.204] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(24)
+[2025-12-18 19:11:08.205] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(24) 0ms
+[2025-12-18 19:11:08.360] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(25)
+[2025-12-18 19:11:08.361] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(25) 0ms
+[2025-12-18 19:11:10.820] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/semanticTokens/full(26)
+[2025-12-18 19:11:10.821] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/semanticTokens/full(26) 0ms
+[2025-12-18 19:11:49.304] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(27)
+[2025-12-18 19:11:49.304] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentLink(28)
+[2025-12-18 19:11:49.305] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/inlayHint(27) 0ms
+[2025-12-18 19:11:49.305] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentLink(28) 0ms
+[2025-12-18 19:11:49.442] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/semanticTokens/full(29)
+[2025-12-18 19:11:49.442] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(30)
+[2025-12-18 19:11:49.447] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/semanticTokens/full(29) 5ms
+[2025-12-18 19:11:49.447] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(30) 5ms
+[2025-12-18 19:11:49.762] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(31)
+[2025-12-18 19:11:49.763] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/inlayHint(31) 0ms
+[2025-12-18 19:11:49.795] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(32)
+[2025-12-18 19:11:49.796] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(32) 1ms
+[2025-12-18 19:12:03.012] [info] [thread 17596] [Server.cpp:173] <-- Handling notification: textDocument/didOpen
+[2025-12-18 19:12:03.014] [info] [thread 17596] [Server.cpp:180] --> Handled notification: textDocument/didOpen 2ms
+[2025-12-18 19:12:03.015] [info] [thread 17596] [Document.cpp:202] Start building PCH for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Game.cpp, command: [ clang++ -std=c++20 -nostdlibinc --target=x86_64-w64-windows-gnu -isystem C:\msys64\ucrt64\include\c++\15.2.0 -isystem C:\msys64\ucrt64\include\c++\15.2.0\x86_64-w64-mingw32 -isystem C:\msys64\ucrt64\include\c++\15.2.0\backward -isystem C:\msys64\ucrt64\include -resource-dir=C:\Users\HP\AppData\Roaming\Code\User\globalStorage\ykiko.clice-vscode\lib\clang\21 C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Game.cpp]
+[2025-12-18 19:12:03.058] [info] [thread 17596] [Document.cpp:230] Building PCH successfully for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Game.cpp
+[2025-12-18 19:12:03.107] [info] [thread 17596] [Document.cpp:352] Building AST successfully for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Game.cpp
+[2025-12-18 19:12:03.140] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentSymbol(33)
+[2025-12-18 19:12:03.141] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/semanticTokens/full(34)
+[2025-12-18 19:12:03.142] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentSymbol(33) 1ms
+[2025-12-18 19:12:03.142] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/semanticTokens/full(34) 0ms
+[2025-12-18 19:12:03.217] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(35)
+[2025-12-18 19:12:03.219] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/inlayHint(35) 1ms
+[2025-12-18 19:12:03.324] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentLink(36)
+[2025-12-18 19:12:03.325] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentLink(36) 1ms
+[2025-12-18 19:12:03.638] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(37)
+[2025-12-18 19:12:03.639] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(38)
+[2025-12-18 19:12:03.639] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(37) 1ms
+[2025-12-18 19:12:03.639] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(38) 0ms
+[2025-12-18 19:12:03.846] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:12:04.007] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(39)
+[2025-12-18 19:12:04.008] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(39) 0ms
+[2025-12-18 19:12:31.453] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(40)
+[2025-12-18 19:12:31.454] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(40) 0ms
+[2025-12-18 19:12:31.499] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:12:31.499] [info] [thread 17596] [Server.cpp:173] <-- Handling notification: textDocument/didOpen
+[2025-12-18 19:12:31.500] [info] [thread 17596] [Server.cpp:180] --> Handled notification: textDocument/didOpen 1ms
+[2025-12-18 19:12:31.501] [info] [thread 17596] [Document.cpp:202] Start building PCH for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Rendere.h, command: [ clang++ -std=c++20 -nostdlibinc --target=x86_64-w64-windows-gnu -isystem C:\msys64\ucrt64\include\c++\15.2.0 -isystem C:\msys64\ucrt64\include\c++\15.2.0\x86_64-w64-mingw32 -isystem C:\msys64\ucrt64\include\c++\15.2.0\backward -isystem C:\msys64\ucrt64\include -resource-dir=C:\Users\HP\AppData\Roaming\Code\User\globalStorage\ykiko.clice-vscode\lib\clang\21 C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Rendere.h]
+[2025-12-18 19:12:31.540] [info] [thread 17596] [Document.cpp:230] Building PCH successfully for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Rendere.h
+[2025-12-18 19:12:31.565] [info] [thread 17596] [Document.cpp:352] Building AST successfully for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Rendere.h
+[2025-12-18 19:12:31.623] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentSymbol(41)
+[2025-12-18 19:12:31.660] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentSymbol(41) 37ms
+[2025-12-18 19:12:31.710] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/semanticTokens/full(42)
+[2025-12-18 19:12:31.712] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/semanticTokens/full(42) 1ms
+[2025-12-18 19:12:31.818] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(43)
+[2025-12-18 19:12:31.821] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/inlayHint(43) 3ms
+[2025-12-18 19:12:32.107] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentLink(44)
+[2025-12-18 19:12:32.107] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(45)
+[2025-12-18 19:12:32.107] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentLink(44) 0ms
+[2025-12-18 19:12:32.107] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(45) 0ms
+[2025-12-18 19:12:32.155] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(46)
+[2025-12-18 19:12:32.157] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(46) 1ms
+[2025-12-18 19:12:32.157] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:12:32.309] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:12:32.309] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(47)
+[2025-12-18 19:12:32.309] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(47) 0ms
+[2025-12-18 19:12:32.455] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(48)
+[2025-12-18 19:12:32.456] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(48) 0ms
+[2025-12-18 19:12:44.501] [info] [thread 17596] [Server.cpp:173] <-- Handling notification: textDocument/didOpen
+[2025-12-18 19:12:44.501] [info] [thread 17596] [Server.cpp:180] --> Handled notification: textDocument/didOpen 0ms
+[2025-12-18 19:12:44.502] [info] [thread 17596] [Document.cpp:202] Start building PCH for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Renderer.cpp, command: [ clang++ -std=c++20 -nostdlibinc --target=x86_64-w64-windows-gnu -isystem C:\msys64\ucrt64\include\c++\15.2.0 -isystem C:\msys64\ucrt64\include\c++\15.2.0\x86_64-w64-mingw32 -isystem C:\msys64\ucrt64\include\c++\15.2.0\backward -isystem C:\msys64\ucrt64\include -resource-dir=C:\Users\HP\AppData\Roaming\Code\User\globalStorage\ykiko.clice-vscode\lib\clang\21 C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Renderer.cpp]
+[2025-12-18 19:12:44.572] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentSymbol(49)
+[2025-12-18 19:12:44.584] [info] [thread 17596] [Document.cpp:230] Building PCH successfully for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Renderer.cpp
+[2025-12-18 19:12:44.619] [info] [thread 17596] [Document.cpp:352] Building AST successfully for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Renderer.cpp
+[2025-12-18 19:12:44.637] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentSymbol(49) 65ms
+[2025-12-18 19:12:44.741] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/semanticTokens/full(50)
+[2025-12-18 19:12:44.776] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/semanticTokens/full(50) 35ms
+[2025-12-18 19:12:44.821] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(51)
+[2025-12-18 19:12:44.828] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/inlayHint(51) 7ms
+[2025-12-18 19:12:45.116] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentLink(52)
+[2025-12-18 19:12:45.116] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentLink(52) 0ms
+[2025-12-18 19:12:45.176] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(53)
+[2025-12-18 19:12:45.177] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(53) 0ms
+[2025-12-18 19:12:45.177] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(54)
+[2025-12-18 19:12:45.178] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(54) 0ms
+[2025-12-18 19:12:45.325] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:12:45.477] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:12:45.477] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(55)
+[2025-12-18 19:12:45.477] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(55) 0ms
+[2025-12-18 19:14:21.245] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(56)
+[2025-12-18 19:14:21.246] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:14:21.246] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(56) 0ms
+[2025-12-18 19:14:21.386] [info] [thread 17596] [Server.cpp:173] <-- Handling notification: textDocument/didOpen
+[2025-12-18 19:14:21.387] [info] [thread 17596] [Server.cpp:180] --> Handled notification: textDocument/didOpen 1ms
+[2025-12-18 19:14:21.387] [info] [thread 17596] [Document.cpp:202] Start building PCH for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\UI.h, command: [ clang++ -std=c++20 -nostdlibinc --target=x86_64-w64-windows-gnu -isystem C:\msys64\ucrt64\include\c++\15.2.0 -isystem C:\msys64\ucrt64\include\c++\15.2.0\x86_64-w64-mingw32 -isystem C:\msys64\ucrt64\include\c++\15.2.0\backward -isystem C:\msys64\ucrt64\include -resource-dir=C:\Users\HP\AppData\Roaming\Code\User\globalStorage\ykiko.clice-vscode\lib\clang\21 C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\UI.h]
+[2025-12-18 19:14:21.423] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentSymbol(57)
+[2025-12-18 19:14:21.493] [info] [thread 17596] [Document.cpp:230] Building PCH successfully for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\UI.h
+[2025-12-18 19:14:21.525] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/semanticTokens/full(58)
+[2025-12-18 19:14:21.527] [info] [thread 17596] [Document.cpp:352] Building AST successfully for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\UI.h
+[2025-12-18 19:14:21.527] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentSymbol(57) 104ms
+[2025-12-18 19:14:21.528] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/semanticTokens/full(58) 2ms
+[2025-12-18 19:14:21.621] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(59)
+[2025-12-18 19:14:21.623] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/inlayHint(59) 2ms
+[2025-12-18 19:14:22.042] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentLink(60)
+[2025-12-18 19:14:22.043] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(61)
+[2025-12-18 19:14:22.043] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentLink(60) 1ms
+[2025-12-18 19:14:22.043] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(61) 0ms
+[2025-12-18 19:14:22.101] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(62)
+[2025-12-18 19:14:22.101] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(62) 0ms
+[2025-12-18 19:14:22.102] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:14:22.250] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:14:22.250] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(63)
+[2025-12-18 19:14:22.250] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(63) 0ms
+[2025-12-18 19:14:22.400] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(64)
+[2025-12-18 19:14:22.401] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(64) 0ms
+[2025-12-18 19:17:29.754] [info] [thread 17596] [Server.cpp:173] <-- Handling notification: textDocument/didOpen
+[2025-12-18 19:17:29.755] [info] [thread 17596] [Server.cpp:180] --> Handled notification: textDocument/didOpen 0ms
+[2025-12-18 19:17:29.755] [info] [thread 17596] [Document.cpp:202] Start building PCH for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\UI.cpp, command: [ clang++ -std=c++20 -nostdlibinc --target=x86_64-w64-windows-gnu -isystem C:\msys64\ucrt64\include\c++\15.2.0 -isystem C:\msys64\ucrt64\include\c++\15.2.0\x86_64-w64-mingw32 -isystem C:\msys64\ucrt64\include\c++\15.2.0\backward -isystem C:\msys64\ucrt64\include -resource-dir=C:\Users\HP\AppData\Roaming\Code\User\globalStorage\ykiko.clice-vscode\lib\clang\21 C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\UI.cpp]
+[2025-12-18 19:17:29.796] [info] [thread 17596] [Document.cpp:230] Building PCH successfully for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\UI.cpp
+[2025-12-18 19:17:29.854] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentSymbol(65)
+[2025-12-18 19:17:29.855] [info] [thread 17596] [Document.cpp:352] Building AST successfully for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\UI.cpp
+[2025-12-18 19:17:29.863] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentSymbol(65) 8ms
+[2025-12-18 19:17:29.992] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/semanticTokens/full(66)
+[2025-12-18 19:17:30.040] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/semanticTokens/full(66) 48ms
+[2025-12-18 19:17:30.080] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(67)
+[2025-12-18 19:17:30.080] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/inlayHint(67) 0ms
+[2025-12-18 19:17:30.363] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentLink(68)
+[2025-12-18 19:17:30.363] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(69)
+[2025-12-18 19:17:30.364] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentLink(68) 1ms
+[2025-12-18 19:17:30.364] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(69) 0ms
+[2025-12-18 19:17:30.419] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(70)
+[2025-12-18 19:17:30.420] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(70) 0ms
+[2025-12-18 19:17:30.420] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:17:30.568] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:17:30.721] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(71)
+[2025-12-18 19:17:30.722] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(71) 0ms
+[2025-12-18 19:18:01.797] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(72)
+[2025-12-18 19:18:01.797] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:18:01.797] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(72) 0ms
+[2025-12-18 19:18:01.871] [info] [thread 17596] [Server.cpp:173] <-- Handling notification: textDocument/didOpen
+[2025-12-18 19:18:01.872] [info] [thread 17596] [Server.cpp:180] --> Handled notification: textDocument/didOpen 0ms
+[2025-12-18 19:18:01.872] [info] [thread 17596] [Document.cpp:202] Start building PCH for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Utils.h, command: [ clang++ -std=c++20 -nostdlibinc --target=x86_64-w64-windows-gnu -isystem C:\msys64\ucrt64\include\c++\15.2.0 -isystem C:\msys64\ucrt64\include\c++\15.2.0\x86_64-w64-mingw32 -isystem C:\msys64\ucrt64\include\c++\15.2.0\backward -isystem C:\msys64\ucrt64\include -resource-dir=C:\Users\HP\AppData\Roaming\Code\User\globalStorage\ykiko.clice-vscode\lib\clang\21 C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Utils.h]
+[2025-12-18 19:18:02.044] [info] [thread 17596] [Document.cpp:230] Building PCH successfully for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Utils.h
+[2025-12-18 19:18:02.081] [info] [thread 17596] [Document.cpp:352] Building AST successfully for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Utils.h
+[2025-12-18 19:18:02.140] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentSymbol(73)
+[2025-12-18 19:18:02.150] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentSymbol(73) 10ms
+[2025-12-18 19:18:02.189] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/semanticTokens/full(74)
+[2025-12-18 19:18:02.190] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/semanticTokens/full(74) 1ms
+[2025-12-18 19:18:02.528] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(75)
+[2025-12-18 19:18:02.529] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/inlayHint(75) 0ms
+[2025-12-18 19:18:02.571] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentLink(76)
+[2025-12-18 19:18:02.572] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentLink(76) 1ms
+[2025-12-18 19:18:02.572] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(77)
+[2025-12-18 19:18:02.573] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(77) 0ms
+[2025-12-18 19:18:02.720] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(78)
+[2025-12-18 19:18:02.721] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:18:02.721] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(78) 1ms
+[2025-12-18 19:18:02.885] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:18:16.703] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(79)
+[2025-12-18 19:18:16.749] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(79) 46ms
+[2025-12-18 19:18:16.797] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(80)
+[2025-12-18 19:18:16.806] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(80) 8ms
+[2025-12-18 19:18:16.829] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:18:16.895] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:18:16.952] [info] [thread 17596] [Server.cpp:173] <-- Handling notification: textDocument/didOpen
+[2025-12-18 19:18:16.955] [info] [thread 17596] [Server.cpp:180] --> Handled notification: textDocument/didOpen 3ms
+[2025-12-18 19:18:16.956] [info] [thread 17596] [Document.cpp:202] Start building PCH for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Utils.cpp, command: [ clang++ -std=c++20 -nostdlibinc --target=x86_64-w64-windows-gnu -isystem C:\msys64\ucrt64\include\c++\15.2.0 -isystem C:\msys64\ucrt64\include\c++\15.2.0\x86_64-w64-mingw32 -isystem C:\msys64\ucrt64\include\c++\15.2.0\backward -isystem C:\msys64\ucrt64\include -resource-dir=C:\Users\HP\AppData\Roaming\Code\User\globalStorage\ykiko.clice-vscode\lib\clang\21 C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Utils.cpp]
+[2025-12-18 19:18:16.956] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentSymbol(81)
+[2025-12-18 19:18:16.985] [info] [thread 17596] [Document.cpp:230] Building PCH successfully for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Utils.cpp
+[2025-12-18 19:18:17.008] [info] [thread 17596] [Document.cpp:352] Building AST successfully for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Utils.cpp
+[2025-12-18 19:18:17.008] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentSymbol(81) 52ms
+[2025-12-18 19:18:17.048] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/semanticTokens/full(82)
+[2025-12-18 19:18:17.049] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/semanticTokens/full(82) 0ms
+[2025-12-18 19:18:17.406] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(83)
+[2025-12-18 19:18:17.407] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/inlayHint(83) 0ms
+[2025-12-18 19:18:17.456] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentLink(84)
+[2025-12-18 19:18:17.457] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentLink(84) 0ms
+[2025-12-18 19:18:17.458] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(85)
+[2025-12-18 19:18:17.458] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(85) 0ms
+[2025-12-18 19:18:17.606] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(86)
+[2025-12-18 19:18:17.607] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(86) 0ms
+[2025-12-18 19:18:17.761] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:18:46.246] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:19:20.950] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(87)
+[2025-12-18 19:19:20.951] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(88)
+[2025-12-18 19:19:20.952] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(87) 1ms
+[2025-12-18 19:19:20.952] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(88) 0ms
+[2025-12-18 19:19:20.967] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(89)
+[2025-12-18 19:19:20.968] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/inlayHint(89) 0ms
+[2025-12-18 19:19:21.096] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:19:21.236] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:19:21.239] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:19:21.320] [info] [thread 17596] [Server.cpp:173] <-- Handling notification: textDocument/didClose
+[2025-12-18 19:19:21.320] [info] [thread 17596] [Server.cpp:180] --> Handled notification: textDocument/didClose 0ms
+[2025-12-18 19:19:21.434] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(90)
+[2025-12-18 19:19:21.435] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/inlayHint(90) 1ms
+[2025-12-18 19:19:21.596] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentLink(91)
+[2025-12-18 19:19:21.596] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(92)
+[2025-12-18 19:19:21.597] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentLink(91) 0ms
+[2025-12-18 19:19:21.597] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(92) 0ms
+[2025-12-18 19:19:22.598] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:19:22.598] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/semanticTokens/full(93)
+[2025-12-18 19:19:22.599] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(94)
+[2025-12-18 19:19:22.599] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/semanticTokens/full(93) 1ms
+[2025-12-18 19:19:22.599] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(94) 0ms
+[2025-12-18 19:19:22.614] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:19:22.678] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(95)
+[2025-12-18 19:19:22.679] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(96)
+[2025-12-18 19:19:22.680] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(95) 1ms
+[2025-12-18 19:19:22.681] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(96) 2ms
+[2025-12-18 19:19:22.819] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:19:22.819] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:19:22.819] [info] [thread 17596] [Server.cpp:173] <-- Handling notification: textDocument/didClose
+[2025-12-18 19:19:22.820] [info] [thread 17596] [Server.cpp:180] --> Handled notification: textDocument/didClose 0ms
+[2025-12-18 19:19:22.820] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(97)
+[2025-12-18 19:19:22.821] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/inlayHint(97) 0ms
+[2025-12-18 19:19:23.176] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentLink(98)
+[2025-12-18 19:19:23.177] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(99)
+[2025-12-18 19:19:23.179] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentLink(98) 2ms
+[2025-12-18 19:19:23.179] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(99) 1ms
+[2025-12-18 19:19:24.320] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/semanticTokens/full(100)
+[2025-12-18 19:19:24.321] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(101)
+[2025-12-18 19:19:24.321] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/semanticTokens/full(100) 1ms
+[2025-12-18 19:19:24.321] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(101) 0ms
+[2025-12-18 19:19:24.336] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-18 19:19:24.408] [info] [thread 17596] [Server.cpp:173] <-- Handling notification: textDocument/didClose
+[2025-12-18 19:19:24.408] [info] [thread 17596] [Server.cpp:180] --> Handled notification: textDocument/didClose 0ms
+[2025-12-18 19:19:24.536] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(102)
+[2025-12-18 19:19:24.536] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentLink(103)
+[2025-12-18 19:19:24.536] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/inlayHint(102) 0ms
+[2025-12-18 19:19:24.536] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentLink(103) 0ms
+[2025-12-18 19:19:24.540] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/semanticTokens/full(104)
+[2025-12-18 19:19:24.543] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/semanticTokens/full(104) 2ms
+[2025-12-18 19:19:24.901] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(105)
+[2025-12-18 19:19:24.901] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(105) 0ms
+[2025-12-18 19:19:26.127] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(106)
+[2025-12-18 19:19:26.128] [info] [thread 17596] [Server.cpp:173] <-- Handling notification: textDocument/didClose
+[2025-12-18 19:19:26.129] [info] [thread 17596] [Server.cpp:180] --> Handled notification: textDocument/didClose 1ms
+[2025-12-18 19:19:26.129] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(106) 1ms
+[2025-12-18 19:19:28.124] [info] [thread 17596] [Server.cpp:173] <-- Handling notification: textDocument/didClose
+[2025-12-18 19:19:28.125] [info] [thread 17596] [Server.cpp:180] --> Handled notification: textDocument/didClose 0ms
+[2025-12-18 19:19:29.498] [info] [thread 17596] [Server.cpp:173] <-- Handling notification: textDocument/didClose
+[2025-12-18 19:19:29.498] [info] [thread 17596] [Server.cpp:180] --> Handled notification: textDocument/didClose 0ms
+[2025-12-18 19:19:31.025] [info] [thread 17596] [Server.cpp:173] <-- Handling notification: textDocument/didClose
+[2025-12-18 19:19:31.025] [info] [thread 17596] [Server.cpp:180] --> Handled notification: textDocument/didClose 0ms
+[2025-12-18 19:19:32.526] [info] [thread 17596] [Server.cpp:173] <-- Handling notification: textDocument/didClose
+[2025-12-18 19:19:32.526] [info] [thread 17596] [Server.cpp:180] --> Handled notification: textDocument/didClose 0ms
+[2025-12-18 19:19:32.589] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(107)
+[2025-12-18 19:19:32.590] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/documentLink(108)
+[2025-12-18 19:19:32.590] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/inlayHint(107) 1ms
+[2025-12-18 19:19:32.592] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/documentLink(108) 1ms
+[2025-12-18 19:19:32.737] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(109)
+[2025-12-18 19:19:32.739] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(109) 1ms
+[2025-12-18 19:19:32.841] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(110)
+[2025-12-18 19:19:32.844] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(110) 3ms
+[2025-12-18 19:19:32.892] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/semanticTokens/full(111)
+[2025-12-18 19:19:32.902] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/semanticTokens/full(111) 9ms
+[2025-12-18 19:19:33.101] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(112)
+[2025-12-18 19:19:33.102] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(112) 0ms
+[2025-12-18 19:19:33.252] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(113)
+[2025-12-18 19:19:33.253] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/foldingRange(113) 0ms
+[2025-12-18 19:19:33.517] [info] [thread 17596] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(114)
+[2025-12-18 19:19:33.518] [info] [thread 17596] [Server.cpp:170] --> Handled request: textDocument/inlayHint(114) 0ms
+[2025-12-18 19:19:33.867] [info] [thread 17596] [Server.cpp:173] <-- Handling notification: textDocument/didClose
+[2025-12-18 19:19:33.867] [info] [thread 17596] [Server.cpp:180] --> Handled notification: textDocument/didClose 0ms
+[2025-12-18 19:58:46.289] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/setTrace
+[2025-12-18 19:58:47.666] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/setTrace
+[2025-12-18 20:03:36.176] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/setTrace
+[2025-12-18 20:03:37.203] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/setTrace
+[2025-12-18 20:03:48.673] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/setTrace
+[2025-12-18 20:03:49.375] [info] [thread 17596] [Server.cpp:155] Ignore unhandled method: $/setTrace
+[2025-12-18 20:05:13.461] [info] [thread 17596] [Server.cpp:163] <-- Handling request: shutdown(115)
+[2025-12-18 20:05:13.474] [info] [thread 17596] [Server.cpp:173] <-- Handling notification: exit
+[2025-12-18 20:05:13.486] [info] [thread 17596] [Document.cpp:141] Save cache info successfully
+[2025-12-18 20:05:13.503] [info] [thread 17596] [Indexer.cpp:164] Successfully save project index to C:\Users\HP\Desktop\PROJET_TUYAUX\.clice\index\project.idx
+[2025-12-18 20:05:13.505] [info] [thread 17596] [Server.cpp:180] --> Handled notification: exit 31ms
+[2025-12-18 20:05:13.506] [info] [thread 17596] [Server.cpp:170] --> Handled request: shutdown(115) 44ms
+[2025-12-18 20:05:13.506] [info] [thread 17596] [clice.cc:133] clice exit normally!

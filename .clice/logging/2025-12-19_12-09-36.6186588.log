@@ -1,0 +1,85 @@
+[2025-12-19 13:09:35.886] [info] [thread 2684] [clice.cc:101] argv[0] = c:\Users\HP\AppData\Roaming\Code\User\globalStorage\ykiko.clice-vscode\bin\clice.exe
+[2025-12-19 13:09:35.888] [info] [thread 2684] [clice.cc:101] argv[1] = --mode=pipe
+[2025-12-19 13:09:35.967] [info] [thread 2684] [clice.cc:115] Server starts listening on stdin/stdout
+[2025-12-19 13:09:36.617] [info] [thread 2684] [Server.cpp:163] <-- Handling request: initialize(0)
+[2025-12-19 13:09:36.617] [info] [thread 2684] [Lifecycle.cpp:8] Initialize from client: Visual Studio Code, version: 1.106.3
+[2025-12-19 13:09:36.618] [warning] [thread 2684] [Lifecycle.cpp:27] Fail to load config, because: Config file doesn't exist!
+[2025-12-19 13:09:36.618] [info] [thread 2684] [Lifecycle.cpp:28] Use default config: {
+    "project": {
+        "cache_dir": "C:\\Users\\HP\\Desktop\\PROJET_TUYAUX\\.clice\\cache",
+        "clang_tidy": false,
+        "compile_commands_dirs": [
+            "C:\\Users\\HP\\Desktop\\PROJET_TUYAUX\\build"
+        ],
+        "index_dir": "C:\\Users\\HP\\Desktop\\PROJET_TUYAUX\\.clice\\index",
+        "logging_dir": "C:\\Users\\HP\\Desktop\\PROJET_TUYAUX\\.clice\\logging",
+        "max_active_file": 8,
+        "root": true
+    },
+    "rules": [],
+    "workspace": "C:\\Users\\HP\\Desktop\\PROJET_TUYAUX"
+}
+[2025-12-19 13:09:36.628] [warning] [thread 2684] [Command.cpp:627] Failed to read CDB file: C:\Users\HP\Desktop\PROJET_TUYAUX\build\compile_commands.json, no such file or directory
+[2025-12-19 13:09:36.628] [warning] [thread 2684] [Command.cpp:647] Can not found any valid CDB file from given directories, search recursively from workspace: C:\Users\HP\Desktop\PROJET_TUYAUX ...
+[2025-12-19 13:09:36.646] [info] [thread 2684] [Document.cpp:78] Load cache info successfully
+[2025-12-19 13:09:36.649] [info] [thread 2684] [Server.cpp:170] --> Handled request: initialize(0) 32ms
+[2025-12-19 13:09:39.800] [info] [thread 2684] [Server.cpp:173] <-- Handling notification: initialized
+[2025-12-19 13:09:39.942] [info] [thread 2684] [Indexer.cpp:110] Load project index form C:\Users\HP\Desktop\PROJET_TUYAUX\.clice\index\project.idx successfully
+[2025-12-19 13:09:39.942] [info] [thread 2684] [Server.cpp:180] --> Handled notification: initialized 141ms
+[2025-12-19 13:09:39.942] [info] [thread 2684] [Server.cpp:173] <-- Handling notification: textDocument/didOpen
+[2025-12-19 13:09:39.944] [info] [thread 2684] [Server.cpp:180] --> Handled notification: textDocument/didOpen 1ms
+[2025-12-19 13:09:40.557] [info] [thread 2684] [Document.cpp:202] Start building PCH for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Utilis.h, command: [ clang++ -std=c++20 -nostdlibinc --target=x86_64-w64-windows-gnu -isystem C:\msys64\ucrt64\include\c++\15.2.0 -isystem C:\msys64\ucrt64\include\c++\15.2.0\x86_64-w64-mingw32 -isystem C:\msys64\ucrt64\include\c++\15.2.0\backward -isystem C:\msys64\ucrt64\include -resource-dir=C:\Users\HP\AppData\Roaming\Code\User\globalStorage\ykiko.clice-vscode\lib\clang\21 C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Utilis.h]
+[2025-12-19 13:09:40.780] [info] [thread 2684] [Document.cpp:230] Building PCH successfully for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Utilis.h
+[2025-12-19 13:09:40.833] [info] [thread 2684] [Document.cpp:352] Building AST successfully for C:\Users\HP\Desktop\PROJET_TUYAUX\MonProjet\Utilis.h
+[2025-12-19 13:09:46.579] [info] [thread 2684] [Server.cpp:163] <-- Handling request: textDocument/documentSymbol(1)
+[2025-12-19 13:09:46.586] [info] [thread 2684] [Server.cpp:170] --> Handled request: textDocument/documentSymbol(1) 6ms
+[2025-12-19 13:09:48.673] [info] [thread 2684] [Server.cpp:163] <-- Handling request: textDocument/documentLink(2)
+[2025-12-19 13:09:48.705] [info] [thread 2684] [Server.cpp:170] --> Handled request: textDocument/documentLink(2) 31ms
+[2025-12-19 13:09:48.952] [info] [thread 2684] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(3)
+[2025-12-19 13:09:48.956] [info] [thread 2684] [Server.cpp:170] --> Handled request: textDocument/inlayHint(3) 3ms
+[2025-12-19 13:09:49.026] [info] [thread 2684] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(4)
+[2025-12-19 13:09:49.055] [info] [thread 2684] [Server.cpp:170] --> Handled request: textDocument/foldingRange(4) 28ms
+[2025-12-19 13:09:49.243] [info] [thread 2684] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(5)
+[2025-12-19 13:09:49.250] [info] [thread 2684] [Server.cpp:170] --> Handled request: textDocument/foldingRange(5) 6ms
+[2025-12-19 13:09:49.422] [info] [thread 2684] [Server.cpp:163] <-- Handling request: textDocument/semanticTokens/full(6)
+[2025-12-19 13:09:49.449] [info] [thread 2684] [Server.cpp:170] --> Handled request: textDocument/semanticTokens/full(6) 27ms
+[2025-12-19 13:09:50.199] [info] [thread 2684] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-19 13:09:50.791] [info] [thread 2684] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-19 13:09:51.062] [info] [thread 2684] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(7)
+[2025-12-19 13:09:51.083] [info] [thread 2684] [Server.cpp:170] --> Handled request: textDocument/foldingRange(7) 20ms
+[2025-12-19 13:09:51.407] [info] [thread 2684] [Server.cpp:163] <-- Handling request: textDocument/documentLink(8)
+[2025-12-19 13:09:51.434] [info] [thread 2684] [Server.cpp:170] --> Handled request: textDocument/documentLink(8) 27ms
+[2025-12-19 13:09:51.594] [info] [thread 2684] [Server.cpp:163] <-- Handling request: textDocument/documentLink(9)
+[2025-12-19 13:09:51.623] [info] [thread 2684] [Server.cpp:170] --> Handled request: textDocument/documentLink(9) 29ms
+[2025-12-19 13:09:51.707] [info] [thread 2684] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-19 13:09:51.990] [info] [thread 2684] [Server.cpp:155] Ignore unhandled method: $/setTrace
+[2025-12-19 13:09:52.068] [info] [thread 2684] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-19 13:09:52.073] [info] [thread 2684] [Server.cpp:163] <-- Handling request: textDocument/documentLink(10)
+[2025-12-19 13:09:52.081] [info] [thread 2684] [Server.cpp:170] --> Handled request: textDocument/documentLink(10) 8ms
+[2025-12-19 13:09:52.221] [info] [thread 2684] [Server.cpp:163] <-- Handling request: textDocument/documentSymbol(11)
+[2025-12-19 13:09:52.233] [info] [thread 2684] [Server.cpp:170] --> Handled request: textDocument/documentSymbol(11) 11ms
+[2025-12-19 13:09:52.321] [info] [thread 2684] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(12)
+[2025-12-19 13:09:52.327] [info] [thread 2684] [Server.cpp:170] --> Handled request: textDocument/inlayHint(12) 5ms
+[2025-12-19 13:09:52.340] [info] [thread 2684] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(13)
+[2025-12-19 13:09:52.397] [info] [thread 2684] [Server.cpp:170] --> Handled request: textDocument/foldingRange(13) 56ms
+[2025-12-19 13:09:53.867] [info] [thread 2684] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(14)
+[2025-12-19 13:09:53.868] [info] [thread 2684] [Server.cpp:170] --> Handled request: textDocument/foldingRange(14) 0ms
+[2025-12-19 13:09:53.869] [info] [thread 2684] [Server.cpp:155] Ignore unhandled method: $/setTrace
+[2025-12-19 13:09:56.403] [info] [thread 2684] [Server.cpp:163] <-- Handling request: textDocument/semanticTokens/full(15)
+[2025-12-19 13:09:56.407] [info] [thread 2684] [Server.cpp:170] --> Handled request: textDocument/semanticTokens/full(15) 3ms
+[2025-12-19 13:09:57.968] [info] [thread 2684] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(16)
+[2025-12-19 13:09:57.970] [info] [thread 2684] [Server.cpp:170] --> Handled request: textDocument/foldingRange(16) 1ms
+[2025-12-19 13:09:58.021] [info] [thread 2684] [Server.cpp:155] Ignore unhandled method: $/cancelRequest
+[2025-12-19 13:09:58.026] [info] [thread 2684] [Server.cpp:163] <-- Handling request: textDocument/inlayHint(17)
+[2025-12-19 13:09:58.027] [info] [thread 2684] [Server.cpp:170] --> Handled request: textDocument/inlayHint(17) 0ms
+[2025-12-19 13:09:58.223] [info] [thread 2684] [Server.cpp:163] <-- Handling request: textDocument/foldingRange(18)
+[2025-12-19 13:09:58.225] [info] [thread 2684] [Server.cpp:170] --> Handled request: textDocument/foldingRange(18) 1ms
+[2025-12-19 13:10:00.615] [info] [thread 2684] [Server.cpp:163] <-- Handling request: textDocument/semanticTokens/full(19)
+[2025-12-19 13:10:00.658] [info] [thread 2684] [Server.cpp:170] --> Handled request: textDocument/semanticTokens/full(19) 42ms
+[2025-12-19 13:10:02.457] [info] [thread 2684] [Server.cpp:163] <-- Handling request: shutdown(20)
+[2025-12-19 13:10:02.512] [info] [thread 2684] [Server.cpp:170] --> Handled request: shutdown(20) 55ms
+[2025-12-19 13:10:02.589] [info] [thread 2684] [Server.cpp:173] <-- Handling notification: exit
+[2025-12-19 13:10:02.603] [info] [thread 2684] [Document.cpp:141] Save cache info successfully
+[2025-12-19 13:10:02.605] [info] [thread 2684] [Indexer.cpp:164] Successfully save project index to C:\Users\HP\Desktop\PROJET_TUYAUX\.clice\index\project.idx
+[2025-12-19 13:10:02.606] [info] [thread 2684] [Server.cpp:180] --> Handled notification: exit 17ms
+[2025-12-19 13:10:02.606] [info] [thread 2684] [clice.cc:133] clice exit normally!
